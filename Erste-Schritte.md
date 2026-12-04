@@ -3,7 +3,7 @@
 # Erste Schritte
 
 ## 1. Installieren
-Lade die passende Version von der [Releases-Seite](https://github.com/moonyxk/WirelessStreamDeck/releases/latest) herunter (Windows, macOS, Linux) und starte die App.
+Lade die passende Version von der [Releases-Seite](https://github.com/moonyxk/WirelessStreamDeck/releases) herunter (Windows, macOS, Linux) und starte die App.
 
 ## 2. Rolle wählen
 Beim ersten Start fragt die App nach der Rolle dieses Geräts:

@@ -10,4 +10,4 @@ Settings are split into categories, including:
 - **Permissions** – approvals and ACL; see [[Permissions|Permissions-en]].
 
 ## Tray and autostart
-> 🚧 **Coming soon.** This feature is still in progress ([#8](https://github.com/moonyxk/WirelessStreamDeck/issues/8)). This page will be filled in once it ships.
+> 🚧 **Coming soon.** This feature is still in progress ([#8](https://github.com/notapng/WirelessStreamDeck/issues/8)). This page will be filled in once it ships.

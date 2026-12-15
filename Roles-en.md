@@ -14,6 +14,6 @@
 - The host can **kick** or **block** devices; see [[Permissions|Permissions-en]].
 
 ## Local
-> 🚧 **Coming soon.** This feature is still in progress ([#7](https://github.com/moonyxk/WirelessStreamDeck/issues/7)). This page will be filled in once it ships.
+> 🚧 **Coming soon.** This feature is still in progress ([#7](https://github.com/notapng/WirelessStreamDeck/issues/7)). This page will be filled in once it ships.
 
 The "Local" role will combine host and deck on one computer without a cloud connection.

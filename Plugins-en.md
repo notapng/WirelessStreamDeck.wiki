@@ -35,7 +35,7 @@ symlinks are blocked.
 
 ## Official gallery
 
-The website exposes metadata from the public `moonyxk/wsd-plugins` repository
+The website exposes metadata from the public `notapng/wsd-plugins` repository
 under `/plugins`. A currently empty index is valid and intentionally shows no
 placeholder plugin. New official releases appear after the ten-minute refresh.
 
@@ -75,7 +75,7 @@ path. Do not store it in the project or repository. See the
 
 WIT 0.2 also supports dynamic option lists (`options`) and live status for
 visible plugin actions. Older WIT 0.1 plugins remain loadable. The gallery was
-implemented in [#13](https://github.com/moonyxk/WirelessStreamDeck/issues/13).
+implemented in [#13](https://github.com/notapng/WirelessStreamDeck/issues/13).
 
 ## Official PowerPoint plugin
 

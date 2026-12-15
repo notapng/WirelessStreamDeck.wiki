@@ -4,7 +4,7 @@
 
 ## Häufige Probleme
 - **Pairing-Code ungültig** – Code abgelaufen. Auf dem Host einen neuen Code anzeigen lassen.
-- **Deck wird nicht erkannt (Linux)** – udev-Regeln für Stream Decks fehlen. Siehe [Hardware-Doku](https://github.com/moonyxk/WirelessStreamDeck/blob/main/docs/hardware.md#linux-zugriffsrechte).
+- **Deck wird nicht erkannt (Linux)** – udev-Regeln für Stream Decks fehlen. Siehe [Hardware-Doku](https://github.com/notapng/WirelessStreamDeck/blob/main/docs/hardware.md#linux-zugriffsrechte).
 - **Aktion passiert nicht** – Aktionen laufen auf dem Host. Ist der Host online? Braucht die Aktion eine Freigabe (🔒)? Siehe [[Berechtigungen]].
 - **Integration getrennt** – In den [[Einstellungen]] unter Integrationen neu verbinden.
 

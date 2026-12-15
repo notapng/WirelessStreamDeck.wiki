@@ -4,7 +4,7 @@
 
 ## Common problems
 - **Invalid pairing code** – the code expired. Let the host show a new one.
-- **Deck not detected (Linux)** – udev rules for Stream Decks are missing. See the [hardware docs](https://github.com/moonyxk/WirelessStreamDeck/blob/main/docs/hardware.md#linux-zugriffsrechte).
+- **Deck not detected (Linux)** – udev rules for Stream Decks are missing. See the [hardware docs](https://github.com/notapng/WirelessStreamDeck/blob/main/docs/hardware.md#linux-zugriffsrechte).
 - **Action does nothing** – actions run on the host. Is the host online? Does the action need an approval (🔒)? See [[Permissions|Permissions-en]].
 - **Integration disconnected** – reconnect it in the [[Settings|Settings-en]] under Integrations.
 

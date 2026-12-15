@@ -10,9 +10,9 @@
 Der Code ist nur kurz gültig. Ist er abgelaufen, zeigt der Host einen neuen.
 
 ## Cloud und LAN
-> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#4](https://github.com/moonyxk/WirelessStreamDeck/issues/4)). Die Seite wird ergänzt, sobald sie fertig ist.
+> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#4](https://github.com/notapng/WirelessStreamDeck/issues/4)). Die Seite wird ergänzt, sobald sie fertig ist.
 
 Aktuell läuft die Verbindung über die Cloud. Eine direkte Verbindung im lokalen Netz folgt.
 
 ## Mehrere Hosts
-> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#9](https://github.com/moonyxk/WirelessStreamDeck/issues/9)). Die Seite wird ergänzt, sobald sie fertig ist.
+> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#9](https://github.com/notapng/WirelessStreamDeck/issues/9)). Die Seite wird ergänzt, sobald sie fertig ist.

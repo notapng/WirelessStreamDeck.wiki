@@ -37,7 +37,7 @@ enthält nur flache, bekannte Dateien; Pfad-Traversal und Symlinks sind gesperrt
 ## Offizielle Galerie
 
 Die Website zeigt unter `/plugins` ausschließlich Metadaten aus dem
-öffentlichen Repository `moonyxk/wsd-plugins`. Ein aktuell leerer Index ist
+öffentlichen Repository `notapng/wsd-plugins`. Ein aktuell leerer Index ist
 gültig und zeigt bewusst keinen Ersatzinhalt. Neue Releases erscheinen nach
 dem 10-Minuten-Index-Intervall automatisch.
 
@@ -79,7 +79,7 @@ Details stehen in [Plugin-API](../../plugin/plugin-api.md).
 WIT 0.2 unterstützt außerdem dynamische Listen (`options`) und Live-Status
 für sichtbare Plugin-Aktionen. Ältere WIT-0.1-Plugins bleiben weiterhin
 ladbar. Die Galerie ist mit
-[#13](https://github.com/moonyxk/WirelessStreamDeck/issues/13) umgesetzt.
+[#13](https://github.com/notapng/WirelessStreamDeck/issues/13) umgesetzt.
 
 ## Offizielles PowerPoint-Plugin
 

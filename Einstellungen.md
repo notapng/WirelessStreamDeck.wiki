@@ -10,4 +10,4 @@ Die Einstellungen sind in Kategorien aufgeteilt, u. a.:
 - **Berechtigungen** – Freigaben und ACL; siehe [[Berechtigungen]].
 
 ## Tray und Autostart
-> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#8](https://github.com/moonyxk/WirelessStreamDeck/issues/8)). Die Seite wird ergänzt, sobald sie fertig ist.
+> 🚧 **Kommt bald.** Diese Funktion ist noch in Arbeit ([#8](https://github.com/notapng/WirelessStreamDeck/issues/8)). Die Seite wird ergänzt, sobald sie fertig ist.

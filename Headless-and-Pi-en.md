@@ -12,4 +12,4 @@
 `npx wireless-stream-deck tui --pair-code 123456`
 
 ## Autostart with systemd
-> 🚧 **Coming soon.** This feature is still in progress ([#3](https://github.com/moonyxk/WirelessStreamDeck/issues/3)). This page will be filled in once it ships.
+> 🚧 **Coming soon.** This feature is still in progress ([#3](https://github.com/notapng/WirelessStreamDeck/issues/3)). This page will be filled in once it ships.
